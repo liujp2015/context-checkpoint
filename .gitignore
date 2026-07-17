@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Claude Code 运行时状态（不入库）
+.context-checkpoint-lastcheck
+*.bak
+*.bak-*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
